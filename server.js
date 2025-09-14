@@ -1,10 +1,10 @@
 import express from "express";
-
+import cors from "cors";
 const app = express();
 const port = 5000;
 
 app.use(express.json());
-
+app.use(cors());
 let tasks = [
   { id: 1, text: "task 7 week 3" },
   { id: 2, text: "learn express basics" },
@@ -33,7 +33,7 @@ app.post("/api/tasks", (req, res) => {
   });
 });
 
-er;
+ 
 app.listen(port, () => {
   console.log(` Server running on http://localhost:${port}`);
 });
